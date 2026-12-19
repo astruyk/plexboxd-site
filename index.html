@@ -1,0 +1,3421 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SniffingGeneral · Plexboxd</title>
+  <meta name="description" content="SniffingGeneral's film and TV ratings.">
+  <link rel="stylesheet" href="static/style.css?v=877e5127c6">
+  <script>document.documentElement.className = "js";</script>
+</head>
+<body>
+
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <img class="avatar" src="avatar.webp" alt="" width="96" height="96">
+    <div>
+      <p class="eyebrow">Plexboxd</p>
+      <h1>SniffingGeneral</h1>
+    </div>
+    <nav aria-label="Sections">
+      <a href="#recent" data-tab="recent">Recent</a>
+<a href="#top-movies" data-tab="top-movies">Top movies</a>
+<a href="#top-tv" data-tab="top-tv">Top TV</a>
+      <a href="#ratings" data-tab="ratings">All ratings</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" aria-label="Stats">
+    <div class="stat"><b>747</b><span>movies watched</span></div>
+    <div class="stat"><b>184</b><span>shows</span></div>
+    <div class="stat"><b>3,869</b><span>episodes</span></div>
+    <div class="stat"><b>765</b><span>ratings</span></div>
+    <div class="stat"><b>511<small>h</small></b><span>watched in 2026</span></div>
+    <div class="stat histo" role="img" aria-label="Rating distribution, average 3.69 out of 5">
+      <div class="bars">
+        <i style="height: 3%" title="0.5★: 4"></i>
+        <i style="height: 6%" title="1★: 13"></i>
+        <i style="height: 3%" title="1.5★: 3"></i>
+        <i style="height: 23%" title="2★: 47"></i>
+        <i style="height: 24%" title="2.5★: 48"></i>
+        <i style="height: 63%" title="3★: 128"></i>
+        <i style="height: 56%" title="3.5★: 113"></i>
+        <i style="height: 100%" title="4★: 203"></i>
+        <i style="height: 28%" title="4.5★: 57"></i>
+        <i style="height: 73%" title="5★: 149"></i>
+      </div>
+      <span>average 3.7★</span>
+    </div>
+  </section>
+
+  <section id="recent" class="tab">
+    <div class="section-head">
+      <h2>Recently watched</h2>
+      <div class="seg" id="recent-filter" role="group" aria-label="Filter recently watched">
+        <button type="button" data-kind="all" aria-pressed="true">All</button>
+        <button type="button" data-kind="movie" aria-pressed="false">Movies</button>
+        <button type="button" data-kind="show" aria-pressed="false">TV</button>
+      </div>
+    </div>
+    <div class="grid" id="recent-grid" data-limit="50">
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/9279" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/acd6cdae4827aede5465.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Jingle All the Way</span>
+<span class="sub">1996</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-12-19">Dec 19, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/791523" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/43b5da0b7f9eea36cf05.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Wildwood</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-12-16">Dec 16, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/645757" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a5245e968ba7e7cc5b3f.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">That Christmas</span>
+<span class="sub">2024</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-12-15">Dec 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1400940" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/756a3e0cefe19672228a.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Clayface</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-12-13">Dec 13, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1765072" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/1e4586049c6a28b1fd11.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">You Can See Everything</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-12-13">Dec 13, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/18988" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/6f1625e4518c89683167.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Lion in Winter</span>
+<span class="sub">1968</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-12-13">Dec 13, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/37945" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/58ad123cae2ed0908a1d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Lion in Winter</span>
+<span class="sub">2003</span>    <span class="row"><time datetime="2026-12-13">Dec 13, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/18988" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/6f1625e4518c89683167.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Lion in Winter</span>
+<span class="sub">1968</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-12-12">Dec 12, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1137888" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/d4416e92a7e8de0b9c67.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Man with the Bag</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 10%" role="img" aria-label="0.5 out of 5 stars"></span><time datetime="2026-12-08">Dec 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/63404" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/adbf2a926b3e15394f25.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Taskmaster</span>
+<span class="sub">S18E08 · The Nexus of Truth</span>    <span class="row"><time datetime="2026-12-06">Dec 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1050266" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2c0be87b9a3c93f325d1.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Who Killed Santa? A Murderville Murder Mystery</span>
+<span class="sub">2022</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-12-04">Dec 4, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/96826" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c9e6c02666f72720f0a7.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Goes Wrong Show</span>
+<span class="sub">S01E01 · The Spirit of Christmas</span>    <span class="row"><time datetime="2026-12-02">Dec 2, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/63404" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/adbf2a926b3e15394f25.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Taskmaster</span>
+<span class="sub">2 episodes · S18E06–E07</span>    <span class="row"><time datetime="2026-12-01">Dec 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/559907" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/002894180ea4d64c70dc.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Green Knight</span>
+<span class="sub">2021</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-11-29">Nov 29, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/237243" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a025c0bf3be89b404621.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Big Brother (2023)</span>
+<span class="sub">S03E09 · Episode 9</span>    <span class="row"><time datetime="2026-11-28">Nov 28, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/81723" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/55c72a73844b1388e502.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">5 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Gilded Age</span>
+<span class="sub">5 episodes · S02E01–E05</span>    <span class="row"><time datetime="2026-11-24">Nov 24, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/409297" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/9d1f2d606f190e46f95b.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">A Dark Song</span>
+<span class="sub">2016</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-11-18">Nov 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/11929" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/51816d1826d144aaff00.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Dolores Claiborne</span>
+<span class="sub">1995</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-11-18">Nov 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1384216" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3e879aa07e62eb2d6078.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Dog Stars</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-11-17">Nov 17, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/63404" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/adbf2a926b3e15394f25.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Taskmaster</span>
+<span class="sub">S18E05 · Big Stupid Things</span>    <span class="row"><time datetime="2026-11-17">Nov 17, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/950028" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/d62afd3a1e26cf540c1f.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Invite</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-11-16">Nov 16, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1400837" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2054fa90c99d28a6964a.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Other Mommy</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-11-15">Nov 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/213375" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/edc7875a9a7bedd2ac24.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">VisionQuest</span>
+<span class="sub">S01E02 · Theseus</span>    <span class="row"><time datetime="2026-11-15">Nov 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1368337" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/808e712e393b1ed94c9d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Odyssey</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-11-15">Nov 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/63404" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/adbf2a926b3e15394f25.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Taskmaster</span>
+<span class="sub">S18E04 · I&#39;m a Girl Who Likes a Clean Line</span>    <span class="row"><time datetime="2026-11-14">Nov 14, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/213375" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/edc7875a9a7bedd2ac24.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">VisionQuest</span>
+<span class="sub">S01E01 · No Strings</span>    <span class="row"><time datetime="2026-11-11">Nov 11, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/63404" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/adbf2a926b3e15394f25.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Taskmaster</span>
+<span class="sub">3 episodes · S18E01–E03</span>    <span class="row"><time datetime="2026-11-10">Nov 10, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1212763" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/659c96c9044e40a64945.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Evil Dead Burn</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-11-08">Nov 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/157845" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/ed171c35578133a22ad8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Rover</span>
+<span class="sub">2014</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-11-08">Nov 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.imdb.com/title/tt50426072/" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/7c74944da2b25025d1f8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">A Story of Derry</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-11-08">Nov 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1423191" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4aaa3ef7822267183a0e.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Resident Evil</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-11-08">Nov 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/285322" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/16c8c7e836cbf24a7c5d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Below</span>
+<span class="sub">S01E02 · Crown and Anchor</span>    <span class="row"><time datetime="2026-11-08">Nov 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/96826" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c9e6c02666f72720f0a7.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Goes Wrong Show</span>
+<span class="sub">S02E05 · The Cornley Drama Festival Part 2</span>    <span class="row"><time datetime="2026-11-07">Nov 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/285322" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/16c8c7e836cbf24a7c5d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Below</span>
+<span class="sub">S01E01 · Come Home Year</span>    <span class="row"><time datetime="2026-11-04">Nov 4, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/96826" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c9e6c02666f72720f0a7.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Goes Wrong Show</span>
+<span class="sub">S02E04 · The Cornley Drama Festival Part 1</span>    <span class="row"><time datetime="2026-11-04">Nov 4, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1315772" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/27116bfbdb4ecf7b04f9.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Minions &amp; Monsters</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-11-03">Nov 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/64396" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0c20055df0472bc3b2f1.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Patriot</span>
+<span class="sub">2 episodes · S01E04–E05</span>    <span class="row"><time datetime="2026-11-02">Nov 2, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1465063" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/61202745ef37c8759edf.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Forgotten Island</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-11-01">Nov 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/288673" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/139200deb1b972d31e40.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Carrie</span>
+<span class="sub">S01E08 · AP PHYSICS</span>    <span class="row"><time datetime="2026-11-01">Nov 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/237243" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a025c0bf3be89b404621.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Big Brother (2023)</span>
+<span class="sub">S03E08 · Episode 8</span>    <span class="row"><time datetime="2026-10-31">Oct 31, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/288673" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/139200deb1b972d31e40.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">5 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Carrie</span>
+<span class="sub">5 episodes · S01E03–E07</span>    <span class="row"><time datetime="2026-10-31">Oct 31, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/64396" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0c20055df0472bc3b2f1.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Patriot</span>
+<span class="sub">3 episodes · S01E01–E03</span>    <span class="row"><time datetime="2026-10-27">Oct 27, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/288673" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/139200deb1b972d31e40.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Carrie</span>
+<span class="sub">3 episodes · S01E01–E02</span>    <span class="row"><time datetime="2026-10-26">Oct 26, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/96826" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c9e6c02666f72720f0a7.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Goes Wrong Show</span>
+<span class="sub">S01E06 · 90 Degrees</span>    <span class="row"><time datetime="2026-10-25">Oct 25, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/10261" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/68325f8f41e90ab564ad.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Switch</span>
+<span class="sub">1991</span>    <span class="row"><time datetime="2026-10-21">Oct 21, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1234731" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/38a3b7c534b78554bbf2.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Anaconda</span>
+<span class="sub">2025</span>    <span class="row"><span class="stars" style="--pct: 40%" role="img" aria-label="2 out of 5 stars"></span><time datetime="2026-10-21">Oct 21, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/50698" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/82f0f03bedd9e6bb6d18.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Grave Encounters</span>
+<span class="sub">2011</span>    <span class="row"><time datetime="2026-10-21">Oct 21, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/34193" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2c5f4a15c22a2b01987d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Magic</span>
+<span class="sub">1978</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-10-18">Oct 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" href="https://www.themoviedb.org/movie/1291595" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/ae54a6a300f4eb49ccb6.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Insidious: Out of the Further</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 50%" role="img" aria-label="2.5 out of 5 stars"></span><time datetime="2026-10-18">Oct 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" href="https://www.themoviedb.org/tv/253941" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/6ee886e1327a7f485552.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">5 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Paper (2025)</span>
+<span class="sub">5 episodes · S02E06–E10</span>    <span class="row"><time datetime="2026-10-18">Oct 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1101412" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/318e3f0c5707a5986822.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Fall 2: Deadpoint</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-10-14">Oct 14, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/969681" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/6181b0e050f9d3d32381.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Spider-Man: Brand New Day</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-10-12">Oct 12, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/9297" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3f2e1c3ec978fee2a679.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Monster House</span>
+<span class="sub">2006</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-10-11">Oct 11, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/2391" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/7ad197cb597c28fea07a.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Tales from the Crypt</span>
+<span class="sub">3 episodes · S01E06–S02E02</span>    <span class="row"><time datetime="2026-10-10">Oct 10, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/253941" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/6ee886e1327a7f485552.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Paper (2025)</span>
+<span class="sub">2 episodes · S02E04–E05</span>    <span class="row"><time datetime="2026-10-06">Oct 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/2391" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/7ad197cb597c28fea07a.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Tales from the Crypt</span>
+<span class="sub">2 episodes · S01E04–E05</span>    <span class="row"><time datetime="2026-10-06">Oct 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/253941" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/6ee886e1327a7f485552.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Paper (2025)</span>
+<span class="sub">S02E03 · Hearst&#39;s Mistress</span>    <span class="row"><time datetime="2026-10-05">Oct 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/10323" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a06f489bc5065be0ebdc.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Clash of the Titans</span>
+<span class="sub">1981</span>    <span class="row"><time datetime="2026-10-05">Oct 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/50839" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a2571295c4774bc54823.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Margin Call</span>
+<span class="sub">2011</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-10-05">Oct 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/253941" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/6ee886e1327a7f485552.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Paper (2025)</span>
+<span class="sub">2 episodes · S02E01–E02</span>    <span class="row"><time datetime="2026-10-04">Oct 4, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/96826" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c9e6c02666f72720f0a7.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Goes Wrong Show</span>
+<span class="sub">S02E03 · There Is No Escape</span>    <span class="row"><time datetime="2026-10-02">Oct 2, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/2391" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/7ad197cb597c28fea07a.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Tales from the Crypt</span>
+<span class="sub">3 episodes · S01E01–E03</span>    <span class="row"><time datetime="2026-10-01">Oct 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/96826" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c9e6c02666f72720f0a7.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Goes Wrong Show</span>
+<span class="sub">2 episodes · S01E02–S02E02</span>    <span class="row"><time datetime="2026-09-29">Sep 29, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/254528" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89327bd1aff70858e3cc.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Hawk</span>
+<span class="sub">2 episodes · S01E09–E10</span>    <span class="row"><time datetime="2026-09-28">Sep 28, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/582596" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c73291bc136f98388adc.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Wrong Missy</span>
+<span class="sub">2020</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-09-27">Sep 27, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/243360" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5ef5e7ef1ce76a23c381.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Ludwig (2024)</span>
+<span class="sub">S02E06 · Episode 6</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-09-25">Sep 25, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1422011" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f22982963c985e153b0e.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">It Ends</span>
+<span class="sub">2025</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-09-20">Sep 20, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/243360" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5ef5e7ef1ce76a23c381.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Ludwig (2024)</span>
+<span class="sub">2 episodes · S02E04–E05</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-09-17">Sep 17, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1137844" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0f9f83ac14b2265658d5.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Mayday</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-09-12">Sep 12, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/243360" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5ef5e7ef1ce76a23c381.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Ludwig (2024)</span>
+<span class="sub">3 episodes · S02E01–E03</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-09-09">Sep 9, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/237243" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a025c0bf3be89b404621.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Big Brother (2023)</span>
+<span class="sub">S03E07 · Episode 7</span>    <span class="row"><time datetime="2026-09-05">Sep 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/254528" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89327bd1aff70858e3cc.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Hawk</span>
+<span class="sub">S01E08 · The Code</span>    <span class="row"><time datetime="2026-08-23">Aug 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/95350" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/94914f03bab1d3ce4326.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Lanterns</span>
+<span class="sub">S01E01 · Pilot</span>    <span class="row"><time datetime="2026-08-23">Aug 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1242332" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/19ea14d4c7b3a9431669.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Normal</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-08-18">Aug 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/295780" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/988850640c284f383563.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Life, Larry and the Pursuit of Unhappiness</span>
+<span class="sub">S01E07 · Lawrence</span>    <span class="row"><time datetime="2026-08-15">Aug 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/63726" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3fd8899e9f657fa93034.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Alone</span>
+<span class="sub">S13E08 · Tides of Fortune</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-08-09">Aug 9, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/295780" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/988850640c284f383563.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Life, Larry and the Pursuit of Unhappiness</span>
+<span class="sub">2 episodes · S01E06</span>    <span class="row"><time datetime="2026-08-07">Aug 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/138502" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0797cc8d697b3ab7a9fb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">X-Men &#39;97</span>
+<span class="sub">S02E08 · The Dead Man&#39;s Hand</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-08-06">Aug 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/210913" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/76a5f7d3f6339e70ac01.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Blood Glacier</span>
+<span class="sub">2013</span>    <span class="row"><span class="stars" style="--pct: 20%" role="img" aria-label="1 out of 5 stars"></span><time datetime="2026-08-06">Aug 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/316992" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8902898e6322daec12b6.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">World War II with Tom Hanks</span>
+<span class="sub">2 episodes · S01E02–E03</span>    <span class="row"><time datetime="2026-08-06">Aug 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/237243" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a025c0bf3be89b404621.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Big Brother (2023)</span>
+<span class="sub">S03E06 · Live Eviction 1</span>    <span class="row"><time datetime="2026-08-05">Aug 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/316992" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8902898e6322daec12b6.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">World War II with Tom Hanks</span>
+<span class="sub">S01E01 · The Beginning</span>    <span class="row"><time datetime="2026-08-05">Aug 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/295780" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/988850640c284f383563.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Life, Larry and the Pursuit of Unhappiness</span>
+<span class="sub">S01E02 · Farewell</span>    <span class="row"><time datetime="2026-08-05">Aug 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/254528" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89327bd1aff70858e3cc.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Hawk</span>
+<span class="sub">2 episodes · S01E06–E07</span>    <span class="row"><time datetime="2026-08-03">Aug 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/61828" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/e7056729c87f6d8cd0dc.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">9 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Detectorists</span>
+<span class="sub">9 episodes · S01E02–S02E04</span>    <span class="row"><time datetime="2026-08-03">Aug 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/63726" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3fd8899e9f657fa93034.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Alone</span>
+<span class="sub">S13E07 · Natural Order</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-08-02">Aug 2, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1081003" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4b4970a39dbd5403e2a8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Supergirl</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 50%" role="img" aria-label="2.5 out of 5 stars"></span><time datetime="2026-08-02">Aug 2, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/237243" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a025c0bf3be89b404621.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Big Brother (2023)</span>
+<span class="sub">S03E05 · Episode 5</span>    <span class="row"><time datetime="2026-07-31">Jul 31, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/61828" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/e7056729c87f6d8cd0dc.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Detectorists</span>
+<span class="sub">S01E01 · Episode 1</span>    <span class="row"><time datetime="2026-07-30">Jul 30, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/138502" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0797cc8d697b3ab7a9fb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">X-Men &#39;97</span>
+<span class="sub">S02E07 · Strange Land, Savage Heart</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-29">Jul 29, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/254528" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89327bd1aff70858e3cc.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Hawk</span>
+<span class="sub">S01E05 · The Prison Yard</span>    <span class="row"><time datetime="2026-07-29">Jul 29, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1375646" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/50da568984076fed9b18.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Colony</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-07-28">Jul 28, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/295780" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/988850640c284f383563.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Life, Larry and the Pursuit of Unhappiness</span>
+<span class="sub">2 episodes · S01E04–E05</span>    <span class="row"><time datetime="2026-07-28">Jul 28, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/60625" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8c4e979dd4ce3d207892.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Rick and Morty</span>
+<span class="sub">S09E10 · Field of Dreams</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-27">Jul 27, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/295780" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/988850640c284f383563.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Life, Larry and the Pursuit of Unhappiness</span>
+<span class="sub">S01E03 · McCarthy</span>    <span class="row"><time datetime="2026-07-27">Jul 27, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1052280" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/33e444680f62d7f627e4.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">It&#39;s What&#39;s Inside</span>
+<span class="sub">2024</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-26">Jul 26, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1284465" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c1fcad07b394fd902660.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Death of Robin Hood</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-07-26">Jul 26, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/63726" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3fd8899e9f657fa93034.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Alone</span>
+<span class="sub">S13E06 · Balancing Act</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-26">Jul 26, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/60625" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8c4e979dd4ce3d207892.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Rick and Morty</span>
+<span class="sub">S09E09 · Salute Your Morts</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-23">Jul 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/138502" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0797cc8d697b3ab7a9fb.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">X-Men &#39;97</span>
+<span class="sub">2 episodes · S02E05–E06</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-23">Jul 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/254528" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89327bd1aff70858e3cc.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Hawk</span>
+<span class="sub">S01E04 · Tears of a Hero</span>    <span class="row"><time datetime="2026-07-22">Jul 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/138502" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0797cc8d697b3ab7a9fb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">X-Men &#39;97</span>
+<span class="sub">S02E04 · Rise of Apocalypse (2)</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-19">Jul 19, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/63726" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3fd8899e9f657fa93034.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Alone</span>
+<span class="sub">S13E05 · Thin Margins</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-19">Jul 19, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/10493" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/95614377f8fb33995461.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Dead Calm</span>
+<span class="sub">1989</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-07-19">Jul 19, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/138502" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0797cc8d697b3ab7a9fb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">X-Men &#39;97</span>
+<span class="sub">S02E03 · Rise of Apocalypse (1)</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-18">Jul 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/254528" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89327bd1aff70858e3cc.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Hawk (2026)</span>
+<span class="sub">3 episodes · S01E01–E03</span>    <span class="row"><time datetime="2026-07-16">Jul 16, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/60625" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8c4e979dd4ce3d207892.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Rick and Morty</span>
+<span class="sub">S09E08 · Rickuiem Mort a Dream</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-15">Jul 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1083381" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a221a8c8f4f8d544b2b5.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Backrooms</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-07-14">Jul 14, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/71915" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/217f72423229e8f3c4fa.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Good Omens</span>
+<span class="sub">S03E01 · The Finale</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-13">Jul 13, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/63726" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3fd8899e9f657fa93034.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Alone</span>
+<span class="sub">S13E04 · Cold Omen</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-12">Jul 12, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/295780" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/988850640c284f383563.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Life, Larry and the Pursuit of Unhappiness</span>
+<span class="sub">S01E02 · Farewell</span>    <span class="row"><time datetime="2026-07-12">Jul 12, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/138502" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0797cc8d697b3ab7a9fb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">X-Men &#39;97</span>
+<span class="sub">S02E02 · A Force to Be Reckoned With</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-09">Jul 9, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/60625" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8c4e979dd4ce3d207892.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Rick and Morty</span>
+<span class="sub">S09E07 · MortGully: The Last Rickforest</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-09">Jul 9, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/138502" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0797cc8d697b3ab7a9fb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">X-Men &#39;97</span>
+<span class="sub">S02E01 · Days of Past Future</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-07">Jul 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/60625" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8c4e979dd4ce3d207892.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Rick and Morty</span>
+<span class="sub">2 episodes · S09E05–E06</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-07">Jul 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/295780" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/988850640c284f383563.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Life, Larry and the Pursuit of Unhappiness</span>
+<span class="sub">S01E01 · Livingston</span>    <span class="row"><time datetime="2026-07-03">Jul 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1339713" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2828a0f7390b65790bdb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Obsession</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-03">Jul 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/63726" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3fd8899e9f657fa93034.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Alone</span>
+<span class="sub">S13E03 · Building Momentum</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-07-02">Jul 2, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/30944" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/dbca02d28e1881677268.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">On the Beach</span>
+<span class="sub">2000</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-07-01">Jul 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/89456" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/931f8883f10fac26bc1c.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Primal</span>
+<span class="sub">S03E10 · An Echo of Eternity</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-07-01">Jul 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/855" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/6679dbadd0c7c1e92769.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Black Hawk Down</span>
+<span class="sub">2001</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-07-01">Jul 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1306368" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/85ee877a039a9e16976a.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Rip</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-06-28">Jun 28, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1127384" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/fb21c6b665d7de8b6a92.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Deep Water</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-06-28">Jun 28, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/63726" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3fd8899e9f657fa93034.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Alone</span>
+<span class="sub">S13E02 · Worlds Collide: Part 2</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-06-28">Jun 28, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/237243" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a025c0bf3be89b404621.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Big Brother (2023)</span>
+<span class="sub">2 episodes · S03E03–E04</span>    <span class="row"><time datetime="2026-06-27">Jun 27, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/89456" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/931f8883f10fac26bc1c.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Primal</span>
+<span class="sub">2 episodes · S03E08–E09</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-06-23">Jun 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/3137" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/b3a1e9bd5e76bc5a47e2.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Babylon 5</span>
+<span class="sub">S01E01 · Midnight on the Firing Line</span>    <span class="row"><time datetime="2026-06-23">Jun 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1116201" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/120d3290b6dc26030117.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Iron Lung</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 40%" role="img" aria-label="2 out of 5 stars"></span><time datetime="2026-06-23">Jun 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1318413" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/07ba86e64fd3c8ba5814.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Pressure</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-06-22">Jun 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/63726" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3fd8899e9f657fa93034.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Alone</span>
+<span class="sub">S13E01 · Worlds Collide: Part 1</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-06-20">Jun 20, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/10590" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4c04b8a64dbc1b2ed523.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">We Were Soldiers</span>
+<span class="sub">2002</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-06-20">Jun 20, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/126254" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/804bbc007ad1ee54feb2.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Midnight Club</span>
+<span class="sub">S01E02 · The Two Danas</span>    <span class="row"><time datetime="2026-06-18">Jun 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/270476" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5bee40d42ececa407e9e.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Widow&#39;s Bay</span>
+<span class="sub">S01E10 · We Hope You Enjoyed Your Time!</span>    <span class="row"><time datetime="2026-06-17">Jun 17, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/60625" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8c4e979dd4ce3d207892.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Rick and Morty</span>
+<span class="sub">S09E04 · A Ricker Runs Through It</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-06-16">Jun 16, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/270476" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5bee40d42ececa407e9e.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Widow&#39;s Bay</span>
+<span class="sub">2 episodes · S01E08–E09</span>    <span class="row"><time datetime="2026-06-15">Jun 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/71915" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/217f72423229e8f3c4fa.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Good Omens</span>
+<span class="sub">S02E06 · Chapter 6: Every Day</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-06-15">Jun 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/270476" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5bee40d42ececa407e9e.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">7 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Widow&#39;s Bay</span>
+<span class="sub">7 episodes · S01E01–E07</span>    <span class="row"><time datetime="2026-06-15">Jun 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/71915" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/217f72423229e8f3c4fa.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Good Omens</span>
+<span class="sub">S02E05 · Chapter 5: The Ball</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-06-08">Jun 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/60625" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8c4e979dd4ce3d207892.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Rick and Morty</span>
+<span class="sub">3 episodes · S09E01–E03</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-06-08">Jun 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1422120" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/701a64605acd24584b7d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Mermaid</span>
+<span class="sub">2025</span>    <span class="row"><time datetime="2026-06-07">Jun 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1430077" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/ece77fcd6faf33b5fd81.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Hokum</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-06-07">Jun 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/71915" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/217f72423229e8f3c4fa.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">10 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Good Omens</span>
+<span class="sub">10 episodes · S01E02–S02E04</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-05-31">May 31, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/484437" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/1f0df73218db5c9e5e55.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Hole in the Ground</span>
+<span class="sub">2019</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-05-24">May 24, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1304313" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/53043a6ab8be73e7aafe.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Lee Cronin&#39;s The Mummy</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-05-24">May 24, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/71915" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/217f72423229e8f3c4fa.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Good Omens</span>
+<span class="sub">S01E01 · In the Beginning</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-05-22">May 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/687163" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/b2f398e7a1f825c9e1e0.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Project Hail Mary</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-05-17">May 17, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/36593" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0f2d77ad89e8171e6da9.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Naked Gun 33 1/3: The Final Insult</span>
+<span class="sub">1994</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-05-17">May 17, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/237243" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a025c0bf3be89b404621.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Big Brother (2023)</span>
+<span class="sub">S03E02 · Episode 2</span>    <span class="row"><time datetime="2026-05-16">May 16, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/126254" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/804bbc007ad1ee54feb2.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Midnight Club</span>
+<span class="sub">S01E01 · The Final Chapter</span>    <span class="row"><time datetime="2026-05-13">May 13, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/194764" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/dfa542999819a47564dc.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">8 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Penguin</span>
+<span class="sub">8 episodes · S01E01–E08</span>    <span class="row"><time datetime="2026-05-13">May 13, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/510388" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5a1e9f3884f92ecbf400.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Villains</span>
+<span class="sub">2019</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-05-11">May 11, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/429733" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/b7c0ad74aab7771712b8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Mayhem</span>
+<span class="sub">2017</span>    <span class="row"><span class="stars" style="--pct: 50%" role="img" aria-label="2.5 out of 5 stars"></span><time datetime="2026-05-10">May 10, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1272837" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/7ed6a1c6660378042a3e.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">28 Years Later: The Bone Temple</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 50%" role="img" aria-label="2.5 out of 5 stars"></span><time datetime="2026-05-10">May 10, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/123105" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/d9c8999e2cb8bf6c6f5b.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Bay</span>
+<span class="sub">2012</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-05-10">May 10, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1318447" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/864909b8108ff56d7b7b.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Apex</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-05-05">May 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/819" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/d1ee830f5cde64bc8245.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Sleepers</span>
+<span class="sub">1996</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-05-03">May 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/110492" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4946c59046fbe59cf647.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Peacemaker</span>
+<span class="sub">S02E08 · Full Nelson</span>    <span class="row"><time datetime="2026-04-30">Apr 30, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/110971" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/95bd59adced8ea97495d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">How To with John Wilson</span>
+<span class="sub">S02E02 · How To Appreciate Wine</span>    <span class="row"><time datetime="2026-04-29">Apr 29, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/110492" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4946c59046fbe59cf647.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">16 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Peacemaker</span>
+<span class="sub">16 episodes · S01E01–S02E07</span>    <span class="row"><time datetime="2026-04-28">Apr 28, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/110971" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/95bd59adced8ea97495d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">How To with John Wilson</span>
+<span class="sub">S02E01 · How To Invest in Real Estate</span>    <span class="row"><time datetime="2026-04-22">Apr 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E15 · 9:00 P.M.</span>    <span class="row"><time datetime="2026-04-21">Apr 21, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/567609" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/dd7015fff53b120005c5.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Ready or Not</span>
+<span class="sub">2019</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-04-21">Apr 21, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/61175" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89ae995d5d7be44536b8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Steven Universe</span>
+<span class="sub">S01E30 · Island Adventure</span>    <span class="row"><time datetime="2026-04-20">Apr 20, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/13022" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/bfb56e31930378bc7b43.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Rogue</span>
+<span class="sub">2007</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-04-20">Apr 20, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1226863" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/dc5525b17e4cf34e2024.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Super Mario Galaxy Movie</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-04-20">Apr 20, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/9472" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/eac5c639eecc74e2a21b.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Dodgeball: A True Underdog Story</span>
+<span class="sub">2004</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-04-18">Apr 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/237243" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a025c0bf3be89b404621.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Big Brother (2023)</span>
+<span class="sub">S03E01 · Live Launch</span>    <span class="row"><time datetime="2026-04-17">Apr 17, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E14 · 8:00 P.M.</span>    <span class="row"><time datetime="2026-04-16">Apr 16, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/10518" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/00df487f6b12d897d409.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Marathon Man</span>
+<span class="sub">1976</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-04-15">Apr 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/124364" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/215586a61520d94837fe.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">5 eps</span>  </div>
+  <div class="meta">
+    <span class="title">FROM</span>
+<span class="sub">5 episodes · S03E06–E10</span>    <span class="row"><time datetime="2026-04-14">Apr 14, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/903" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f99c3c390884bd1652b3.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Black Books</span>
+<span class="sub">S02E02 · Fever</span>    <span class="row"><time datetime="2026-04-13">Apr 13, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/124364" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/215586a61520d94837fe.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">FROM</span>
+<span class="sub">2 episodes · S03E04–E05</span>    <span class="row"><time datetime="2026-04-13">Apr 13, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/568" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/41f1e063b076a248fcab.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Apollo 13</span>
+<span class="sub">1995</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-04-12">Apr 12, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/124364" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/215586a61520d94837fe.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">4 eps</span>  </div>
+  <div class="meta">
+    <span class="title">FROM</span>
+<span class="sub">4 episodes · S02E10–S03E03</span>    <span class="row"><time datetime="2026-04-08">Apr 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1193501" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/d3c4df62a6a3e1ed1840.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Whistle</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-04-06">Apr 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1470130" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f668219e6fc686cd8b18.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Mortuary Assistant</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 30%" role="img" aria-label="1.5 out of 5 stars"></span><time datetime="2026-04-06">Apr 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/467905" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/3168ef6d10fb1b25f5e5.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">How to Make a Killing</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-04-06">Apr 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1327819" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4b26a56c21b36c73daa2.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Hoppers</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-04-06">Apr 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E13 · 7:00 P.M.</span>    <span class="row"><time datetime="2026-04-05">Apr 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/903" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f99c3c390884bd1652b3.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Black Books</span>
+<span class="sub">S02E01 · The Entertainer</span>    <span class="row"><time datetime="2026-04-04">Apr 4, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E12 · 6:00 P.M.</span>    <span class="row"><time datetime="2026-04-03">Apr 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/124364" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/215586a61520d94837fe.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">FROM</span>
+<span class="sub">2 episodes · S02E08–E09</span>    <span class="row"><time datetime="2026-03-31">Mar 31, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/560144" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/531bcbfbd225b6ae97db.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Skylines</span>
+<span class="sub">2020</span>    <span class="row"><span class="stars" style="--pct: 40%" role="img" aria-label="2 out of 5 stars"></span><time datetime="2026-03-30">Mar 30, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/271404" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2d740f8c53cbccb972fc.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Beyond Skyline</span>
+<span class="sub">2017</span>    <span class="row"><span class="stars" style="--pct: 40%" role="img" aria-label="2 out of 5 stars"></span><time datetime="2026-03-30">Mar 30, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/42684" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/bfee2007f09562682f50.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Skyline</span>
+<span class="sub">2010</span>    <span class="row"><span class="stars" style="--pct: 40%" role="img" aria-label="2 out of 5 stars"></span><time datetime="2026-03-29">Mar 29, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E12 · 6:00 P.M.</span>    <span class="row"><time datetime="2026-03-28">Mar 28, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/903" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f99c3c390884bd1652b3.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Black Books</span>
+<span class="sub">S01E06 · He&#39;s Leaving Home</span>    <span class="row"><time datetime="2026-03-27">Mar 27, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/124364" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/215586a61520d94837fe.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">11 eps</span>  </div>
+  <div class="meta">
+    <span class="title">FROM</span>
+<span class="sub">11 episodes · S01E08–S02E07</span>    <span class="row"><time datetime="2026-03-26">Mar 26, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1198994" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/bdd806c6ade45a3054c1.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Send Help</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-03-23">Mar 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1510745" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f13af2570ea628d746f4.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Bodycam</span>
+<span class="sub">2025</span>    <span class="row"><time datetime="2026-03-23">Mar 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/696393" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89b89483c5b31355a2ca.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Cold Storage</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 40%" role="img" aria-label="2 out of 5 stars"></span><time datetime="2026-03-23">Mar 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/474350" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4287ad9290f5a00e2aa6.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">It: Chapter Two</span>
+<span class="sub">2019</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-03-22">Mar 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1633264" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0bc7908c4fb1047661ec.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Louis Theroux: Inside the Manosphere</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-03-22">Mar 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/312428" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2e4e05248920ba7b6a16.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Neighbors (2026)</span>
+<span class="sub">S01E06 · Yellow Thong Bikini</span>    <span class="row"><time datetime="2026-03-22">Mar 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/346364" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2ca62cf2126ecaf87c79.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">It</span>
+<span class="sub">2017</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-03-22">Mar 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E11 · 5:00 P.M.</span>    <span class="row"><time datetime="2026-03-20">Mar 20, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/312428" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2e4e05248920ba7b6a16.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Neighbors (2026)</span>
+<span class="sub">S01E05 · Halloween Competition</span>    <span class="row"><time datetime="2026-03-19">Mar 19, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/11450" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5efeaab8ade6439a8054.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Quiz Show</span>
+<span class="sub">1994</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-03-15">Mar 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E10 · 4:00 P.M.</span>    <span class="row"><time datetime="2026-03-14">Mar 14, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/124364" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/215586a61520d94837fe.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">7 eps</span>  </div>
+  <div class="meta">
+    <span class="title">FROM</span>
+<span class="sub">7 episodes · S01E01–E07</span>    <span class="row"><time datetime="2026-03-11">Mar 11, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/185" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0dab856de5f1d91a198a.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">7 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Carnivàle</span>
+<span class="sub">7 episodes · S01E01–E07</span>    <span class="row"><time datetime="2026-03-09">Mar 9, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/312428" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2e4e05248920ba7b6a16.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Neighbors (2026)</span>
+<span class="sub">S01E03 · Patch of Grass</span>    <span class="row"><time datetime="2026-03-08">Mar 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/346364" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2ca62cf2126ecaf87c79.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">It</span>
+<span class="sub">2017</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-03-08">Mar 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/903" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f99c3c390884bd1652b3.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Black Books</span>
+<span class="sub">S01E05 · The Big Lock-Out</span>    <span class="row"><time datetime="2026-03-08">Mar 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/312428" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2e4e05248920ba7b6a16.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Neighbors (2026)</span>
+<span class="sub">S01E04 · White Privilege Card</span>    <span class="row"><time datetime="2026-03-07">Mar 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E09 · 3:00 P.M.</span>    <span class="row"><time datetime="2026-03-07">Mar 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/94028" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/ebba6e0489248564b968.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">8 eps</span>  </div>
+  <div class="meta">
+    <span class="title">RIPLEY</span>
+<span class="sub">8 episodes · S01E01–E08</span>    <span class="row"><time datetime="2026-03-05">Mar 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/903" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f99c3c390884bd1652b3.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Black Books</span>
+<span class="sub">S01E04 · The Blackout</span>    <span class="row"><time datetime="2026-03-03">Mar 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/399248" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/db6cc910537ea86cb117.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Beirut</span>
+<span class="sub">2018</span>    <span class="row"><span class="stars" style="--pct: 60%" role="img" aria-label="3 out of 5 stars"></span><time datetime="2026-03-01">Mar 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/903" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f99c3c390884bd1652b3.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Black Books</span>
+<span class="sub">2 episodes · S01E02–E03</span>    <span class="row"><time datetime="2026-03-01">Mar 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/13223" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/70ef48089fa54b14819d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Gran Torino</span>
+<span class="sub">2008</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-03-01">Mar 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/903" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f99c3c390884bd1652b3.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Black Books</span>
+<span class="sub">S01E01 · Cooking the Books</span>    <span class="row"><time datetime="2026-02-28">Feb 28, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E08 · 2:00 P.M.</span>    <span class="row"><time datetime="2026-02-26">Feb 26, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/74" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0b0fe6f47972c096f3f9.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">War of the Worlds</span>
+<span class="sub">2005</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-02-26">Feb 26, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/2652" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/e4b5299e1435f2eac0d6.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Hard Candy</span>
+<span class="sub">2005</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-02-25">Feb 25, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/89456" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/931f8883f10fac26bc1c.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Primal</span>
+<span class="sub">S03E07 · Heart of the Undead</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-02-24">Feb 24, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/803796" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/01084276602068249a2f.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">KPop Demon Hunters</span>
+<span class="sub">2025</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-02-24">Feb 24, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/224372" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/944e040ed51af424f122.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">A Knight of the Seven Kingdoms</span>
+<span class="sub">S01E06 · The Morrow</span>    <span class="row"><time datetime="2026-02-24">Feb 24, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/312428" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2e4e05248920ba7b6a16.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Neighbors (2026)</span>
+<span class="sub">S01E02</span>    <span class="row"><time datetime="2026-02-24">Feb 24, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/224372" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/944e040ed51af424f122.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">A Knight of the Seven Kingdoms</span>
+<span class="sub">S01E05 · In the Name of the Mother</span>    <span class="row"><time datetime="2026-02-23">Feb 23, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/312428" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2e4e05248920ba7b6a16.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Neighbors (2026)</span>
+<span class="sub">S01E01</span>    <span class="row"><time datetime="2026-02-22">Feb 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/680493" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a0c752eba9444b5169bd.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Return to Silent Hill</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 20%" role="img" aria-label="1 out of 5 stars"></span><time datetime="2026-02-22">Feb 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/95480" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/e320c41b1c9467cd394a.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Slow Horses</span>
+<span class="sub">2 episodes · S05E05–E06</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-02-22">Feb 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1317288" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5c62d1b2d051bf5e3ea1.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Marty Supreme</span>
+<span class="sub">2025</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-02-21">Feb 21, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E07 · 1:00 P.M.</span>    <span class="row"><time datetime="2026-02-19">Feb 19, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/259909" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/cb107f1d018c754437e9.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">7 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Dexter: Resurrection</span>
+<span class="sub">7 episodes · S01E04–E10</span>    <span class="row"><time datetime="2026-02-19">Feb 19, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/89456" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/931f8883f10fac26bc1c.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Primal</span>
+<span class="sub">S03E06 · Cavern of Horrors</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-02-17">Feb 17, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/259909" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/cb107f1d018c754437e9.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Dexter: Resurrection</span>
+<span class="sub">3 episodes · S01E01–E03</span>    <span class="row"><time datetime="2026-02-17">Feb 17, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/224372" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/944e040ed51af424f122.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">5 eps</span>  </div>
+  <div class="meta">
+    <span class="title">A Knight of the Seven Kingdoms</span>
+<span class="sub">5 episodes · S01E01–E05</span>    <span class="row"><time datetime="2026-02-16">Feb 16, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/15196" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/43fec82f1ca929875949.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Clue</span>
+<span class="sub">1985</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-02-14">Feb 14, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">S02E06 · 12:00 P.M.</span>    <span class="row"><time datetime="2026-02-12">Feb 12, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/100088" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a95a553092bc645d42de.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Last of Us</span>
+<span class="sub">3 episodes · S02E05–E07</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-02-12">Feb 12, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/61175" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89ae995d5d7be44536b8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Steven Universe</span>
+<span class="sub">S01E29 · Secret Team</span>    <span class="row"><time datetime="2026-02-10">Feb 10, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/100088" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a95a553092bc645d42de.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Last of Us</span>
+<span class="sub">S02E04 · Day One</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-02-10">Feb 10, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/89456" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/931f8883f10fac26bc1c.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Primal</span>
+<span class="sub">S03E05 · The Dead Cast No Shadow</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-02-09">Feb 9, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/100088" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a95a553092bc645d42de.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Last of Us</span>
+<span class="sub">3 episodes · S02E01–E03</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-02-09">Feb 9, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/106379" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/73a7acf005f61fa35517.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Fallout</span>
+<span class="sub">S02E08 · The Strip</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-02-09">Feb 9, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/250307" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/8740af89b7a3512b5ecb.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">21 eps</span>  </div>
+  <div class="meta">
+    <span class="title">The Pitt</span>
+<span class="sub">21 episodes · S01E01–S02E05</span>    <span class="row"><time datetime="2026-02-08">Feb 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/89456" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/931f8883f10fac26bc1c.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Primal</span>
+<span class="sub">S03E04 · Prey for The Wicked</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-02-03">Feb 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/106379" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/73a7acf005f61fa35517.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Fallout</span>
+<span class="sub">3 episodes · S02E05–E07</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-02-01">Feb 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1019939" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/7747573b54979093b6a5.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Hundreds of Beavers</span>
+<span class="sub">2024</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-02-01">Feb 1, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/21793" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/afd2750ca66c503079bc.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Chipmunk Adventure</span>
+<span class="sub">1987</span>    <span class="row"><time datetime="2026-01-31">Jan 31, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/106379" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/73a7acf005f61fa35517.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">5 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Fallout</span>
+<span class="sub">5 episodes · S02E01–E04</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-01-31">Jan 31, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1043197" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/ebd41deebf0d6b04626a.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Dust Bunny</span>
+<span class="sub">2025</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-01-27">Jan 27, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/89456" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/931f8883f10fac26bc1c.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">4 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Primal</span>
+<span class="sub">4 episodes · S02E10–S03E03</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-01-26">Jan 26, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/501170" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0f1d45c65425bb00e6cf.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Doctor Sleep</span>
+<span class="sub">2019</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-01-25">Jan 25, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/125988" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/ee94f8f25bf6e5a92b06.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">6 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Silo</span>
+<span class="sub">6 episodes · S02E06–E10</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-01-25">Jan 25, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/110971" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/95bd59adced8ea97495d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">How To with John Wilson</span>
+<span class="sub">S01E06 · How To Cook the Perfect Risotto</span>    <span class="row"><time datetime="2026-01-24">Jan 24, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/125988" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/ee94f8f25bf6e5a92b06.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">14 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Silo</span>
+<span class="sub">14 episodes · S01E01–S02E05</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-01-22">Jan 22, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/22660" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c227e10dced09913f1d6.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Old Yeller</span>
+<span class="sub">1957</span>    <span class="row"><time datetime="2026-01-19">Jan 19, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/225171" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/1a6f2f650628e049cecf.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">PLUR1BUS</span>
+<span class="sub">2 episodes · S01E08–E09</span>    <span class="row"><time datetime="2026-01-19">Jan 19, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/110971" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/95bd59adced8ea97495d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">How To with John Wilson</span>
+<span class="sub">S01E05 · How To Split the Check</span>    <span class="row"><time datetime="2026-01-19">Jan 19, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/61175" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89ae995d5d7be44536b8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Steven Universe</span>
+<span class="sub">S01E28 · Space Race</span>    <span class="row"><time datetime="2026-01-18">Jan 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/225171" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/1a6f2f650628e049cecf.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">8 eps</span>  </div>
+  <div class="meta">
+    <span class="title">PLUR1BUS</span>
+<span class="sub">8 episodes · S01E01–E07</span>    <span class="row"><time datetime="2026-01-18">Jan 18, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/330459" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/394969a7acb40ff0977b.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Rogue One: A Star Wars Story</span>
+<span class="sub">2016</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-01-17">Jan 17, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/975225" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/f9dd80c5d15e6e65c763.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Spinal Tap II: The End Continues</span>
+<span class="sub">2025</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-01-16">Jan 16, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/83867" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/1e60e3c0dc9a770af66a.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">3 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Andor</span>
+<span class="sub">3 episodes · S02E10–E12</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-01-15">Jan 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/11031" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/1416589adb0004e9ee0b.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">This Is Spinal Tap</span>
+<span class="sub">1984</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-01-15">Jan 15, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/320" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0beb5c75219cfd61d4ce.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Insomnia</span>
+<span class="sub">2002</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-01-14">Jan 14, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/9475" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/b3e3a64eb6effa87c3d2.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Scent of a Woman</span>
+<span class="sub">1992</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-01-13">Jan 13, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/45657" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c4a424df46871fd14ef1.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Ward</span>
+<span class="sub">2010</span>    <span class="row"><span class="stars" style="--pct: 20%" role="img" aria-label="1 out of 5 stars"></span><time datetime="2026-01-12">Jan 12, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/21208" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4b0b6e4d0594d60021af.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Orphan</span>
+<span class="sub">2009</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-01-11">Jan 11, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/842924" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/9e8bed4b3019a8451a41.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Life of Chuck</span>
+<span class="sub">2025</span>    <span class="row"><span class="stars" style="--pct: 70%" role="img" aria-label="3.5 out of 5 stars"></span><time datetime="2026-01-11">Jan 11, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/497" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a30f18a7a6c2b96eec38.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Green Mile</span>
+<span class="sub">1999</span>    <span class="row"><span class="stars" style="--pct: 90%" role="img" aria-label="4.5 out of 5 stars"></span><time datetime="2026-01-11">Jan 11, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/11072" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a97327155f91baa05196.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Blazing Saddles</span>
+<span class="sub">1974</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-01-11">Jan 11, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/110971" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/95bd59adced8ea97495d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">How To with John Wilson</span>
+<span class="sub">S01E04 · How To Cover Your Furniture</span>    <span class="row"><time datetime="2026-01-10">Jan 10, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/1460" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5996526fa55c38d1c1fa.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Andy Richter Controls the Universe</span>
+<span class="sub">S02E06 · The Show Might Go On</span>    <span class="row"><time datetime="2026-01-09">Jan 9, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/821" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/d3b948bc0c9158d7b987.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Judgment at Nuremberg</span>
+<span class="sub">1961</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-01-09">Jan 9, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/61175" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89ae995d5d7be44536b8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Steven Universe</span>
+<span class="sub">S01E27 · House Guest</span>    <span class="row"><time datetime="2026-01-08">Jan 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/83867" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/1e60e3c0dc9a770af66a.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Andor</span>
+<span class="sub">2 episodes · S02E08–E09</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-01-08">Jan 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/736526" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c002f8d45ee0bb7a0462.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Troll</span>
+<span class="sub">2022</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-01-08">Jan 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/1460" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5996526fa55c38d1c1fa.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Andy Richter Controls the Universe</span>
+<span class="sub">S02E05 · Relationship Ripcord</span>    <span class="row"><time datetime="2026-01-08">Jan 8, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="movie" hidden href="https://www.themoviedb.org/movie/1242898" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/771a27dc6cce833fc523.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Predator: Badlands</span>
+<span class="sub">2025</span>    <span class="row"><span class="stars" style="--pct: 40%" role="img" aria-label="2 out of 5 stars"></span><time datetime="2026-01-07">Jan 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/1460" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5996526fa55c38d1c1fa.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Andy Richter Controls the Universe</span>
+<span class="sub">S02E04 · Holy Sheep</span>    <span class="row"><time datetime="2026-01-07">Jan 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/61175" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89ae995d5d7be44536b8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Steven Universe</span>
+<span class="sub">S01E26 · Ocean Gem</span>    <span class="row"><time datetime="2026-01-07">Jan 7, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/83867" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/1e60e3c0dc9a770af66a.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">2 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Andor</span>
+<span class="sub">2 episodes · S02E06–E07</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-01-06">Jan 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/61175" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/89ae995d5d7be44536b8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Steven Universe</span>
+<span class="sub">S01E25 · Mirror Gem</span>    <span class="row"><time datetime="2026-01-06">Jan 6, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/83867" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/1e60e3c0dc9a770af66a.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">17 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Andor</span>
+<span class="sub">17 episodes · S01E01–S02E05</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span><time datetime="2026-01-05">Jan 5, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/58957" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/19fa43bd2d630ee617ba.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Nathan for You</span>
+<span class="sub">S04E07 · Finding Frances</span>    <span class="row"><time datetime="2026-01-03">Jan 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/157239" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/1d5a4da035b0949f6fa0.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">8 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Alien: Earth</span>
+<span class="sub">8 episodes · S01E01–E08</span>    <span class="row"><span class="stars" style="--pct: 80%" role="img" aria-label="4 out of 5 stars"></span><time datetime="2026-01-03">Jan 3, 2026</time></span>
+  </div>
+</a>
+
+      <a class="card" data-kind="show" hidden href="https://www.themoviedb.org/tv/66732" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/2d203e44b83891781063.webp" alt="" loading="lazy" width="300" height="450">
+<span class="badge">8 eps</span>  </div>
+  <div class="meta">
+    <span class="title">Stranger Things</span>
+<span class="sub">8 episodes · S05E01–E08</span>    <span class="row"><time datetime="2026-01-02">Jan 2, 2026</time></span>
+  </div>
+</a>
+
+    </div>
+    <button type="button" class="more" id="recent-more" hidden>Load more</button>
+    <p class="empty" id="recent-empty" hidden>Nothing here yet.</p>
+  </section>
+
+    <section id="top-movies" class="tab">
+    <h2>Top rated movies</h2>
+    <div class="grid shelf" data-kind="movie">
+      <a class="card" href="https://www.themoviedb.org/movie/791523" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/43b5da0b7f9eea36cf05.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Wildwood</span>
+<span class="sub">2026</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/694" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/750969590fe7f8cbb2ea.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Shining</span>
+<span class="sub">1980</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/12133" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/ea795d6aee15eca01f0e.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Step Brothers</span>
+<span class="sub">2008</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/3131" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/382bed25a46fa844d79a.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Gangs of New York</span>
+<span class="sub">2002</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/1019939" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/7747573b54979093b6a5.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Hundreds of Beavers</span>
+<span class="sub">2024</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/568" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/41f1e063b076a248fcab.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Apollo 13</span>
+<span class="sub">1995</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/11635" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/fe26d6e33b635674eb55.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Old School</span>
+<span class="sub">2003</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/16914" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/466842f2c8c1c37cb31e.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Cruel Sea</span>
+<span class="sub">1953</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/55461" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a4866c729ed4054b54a5.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Donald&#39;s Snow Fight</span>
+<span class="sub">1942</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/346" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/a4fd21e1f3ac648e4308.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Seven Samurai</span>
+<span class="sub">1954</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/137" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4cd7d109d1c9321a7357.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Groundhog Day</span>
+<span class="sub">1993</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/426063" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/110f563ddf481f91dbc8.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Nosferatu</span>
+<span class="sub">2024</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/18988" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/6f1625e4518c89683167.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Lion in Winter</span>
+<span class="sub">1968</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/510" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/cd549a4a9f10c9c1251b.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">One Flew Over the Cuckoo&#39;s Nest</span>
+<span class="sub">1975</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/10530" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/433e8276f047e6f83406.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Pocahontas</span>
+<span class="sub">1995</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/943134" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/7357816758129748e098.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Animal Kingdom</span>
+<span class="sub">2023</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/11" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/98461e8521f835d713d6.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Star Wars: Episode IV - A New Hope</span>
+<span class="sub">1977</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/9509" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0a18be92f78218f6f572.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Man on Fire</span>
+<span class="sub">2004</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/576" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/ac85a709e69af4da8850.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Wild Bunch</span>
+<span class="sub">1969</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/70133" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/6b39d4f444807d2f47e0.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Sharpe&#39;s Rifles</span>
+<span class="sub">1993</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/847" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/b4369fa8e6da7ffd4df2.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Willow</span>
+<span class="sub">1988</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/33" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/207df5a4691885525262.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Unforgiven</span>
+<span class="sub">1992</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/8764" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/ab8cc8d237172521cfa6.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Top Secret!</span>
+<span class="sub">1984</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/movie/1892" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/0ebbdc5eb151fe5fedf0.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Star Wars: Episode VI - Return of the Jedi</span>
+<span class="sub">1983</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+    </div>
+    <button type="button" class="more" hidden>Load more</button>
+  </section>
+
+    <section id="top-tv" class="tab">
+    <h2>Top rated TV</h2>
+    <div class="grid shelf" data-kind="show">
+      <a class="card" href="https://www.themoviedb.org/tv/72844" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/672af6613769539114ad.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Haunting of Hill House</span>
+<span class="sub">2018</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/243360" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/5ef5e7ef1ce76a23c381.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Ludwig (2024)</span>
+<span class="sub">2024</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/34379" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/88ce1ead7ed7cbb9af5a.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Rake</span>
+<span class="sub">2010</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/87108" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/840ff92f6b3c0cc46c4d.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Chernobyl</span>
+<span class="sub">2019</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/61617" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4e3f9d93420e5b11e993.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Over the Garden Wall</span>
+<span class="sub">2014</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/95396" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/c929197acc195366ca8f.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Severance</span>
+<span class="sub">2022</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/92685" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/e8886d37a9d29c5d8157.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Owl House</span>
+<span class="sub">2020</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/2710" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/448aad9c7d59a82589b5.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">It&#39;s Always Sunny in Philadelphia</span>
+<span class="sub">2005</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/126929" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/9e514bb817935c67c3b5.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Welcome to Wrexham</span>
+<span class="sub">2022</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/1400" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/b79a23eafef5832f71af.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Seinfeld</span>
+<span class="sub">1989</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/83631" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/76bf2a90a1018717baef.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">What We Do in the Shadows</span>
+<span class="sub">2019</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/2342" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/869c0df76b275374b9ad.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Clone High</span>
+<span class="sub">2002</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/4546" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/53c2e5c6656c9281b2cf.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Curb Your Enthusiasm</span>
+<span class="sub">2000</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/17174" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/b5491b63eb2ba2a26b32.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Ghosts (2019)</span>
+<span class="sub">2019</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/17287" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/267ef3071c46b7f67fa1.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Party Down</span>
+<span class="sub">2009</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/126308" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/7a3a65d483fda66be45c.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Shōgun</span>
+<span class="sub">2024</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/751" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/4d9ca2900371eb320b7a.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The World at War</span>
+<span class="sub">1973</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/89456" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/931f8883f10fac26bc1c.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Primal</span>
+<span class="sub">2019</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/95171" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/d2e206e516be7f71fa52.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Prehistoric Planet</span>
+<span class="sub">2022</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/94605" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/da274288cdd386e1cf30.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Arcane</span>
+<span class="sub">2021</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/90802" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/9feb816cb824893db93f.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Sandman</span>
+<span class="sub">2022</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/1542" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/787dc0172df7f8dc8d63.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Frisky Dingo</span>
+<span class="sub">2006</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/83659" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/40e40d0e9af2d884e213.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">Guillermo del Toro&#39;s Cabinet of Curiosities</span>
+<span class="sub">2022</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+      <a class="card" href="https://www.themoviedb.org/tv/135934" target="_blank" rel="noopener noreferrer">
+  <div class="poster">
+    <img src="posters/803bb60fc02582721e76.webp" alt="" loading="lazy" width="300" height="450">
+  </div>
+  <div class="meta">
+    <span class="title">The Legend of Vox Machina</span>
+<span class="sub">2022</span>    <span class="row"><span class="stars" style="--pct: 100%" role="img" aria-label="5 out of 5 stars"></span></span>
+  </div>
+</a>
+
+    </div>
+    <button type="button" class="more" hidden>Load more</button>
+  </section>
+
+
+  <section id="ratings" class="tab">
+    <h2>All ratings</h2>
+    <form class="controls" id="controls" onsubmit="return false">
+      <input type="search" id="q" placeholder="Search titles" aria-label="Search titles" autocomplete="off">
+      <select id="type" aria-label="Type">
+        <option value="main">Movies &amp; shows</option>
+        <option value="movie">Movies</option>
+        <option value="show">Shows</option>
+      </select>
+      <select id="min" aria-label="Rating">
+        <option value="0">Any rating</option>
+        <option value="5">★★★★★ only</option>
+        <option value="4.5">4½ and up</option>
+        <option value="4">4 and up</option>
+        <option value="3.5">3½ and up</option>
+        <option value="3">3 and up</option>
+        <option value="2">2 and up</option>
+        <option value="-2.5">2½ and under</option>
+      </select>
+      <select id="sort" aria-label="Sort">
+        <option value="rated-desc">Recently rated</option>
+        <option value="rated-asc">First rated</option>
+        <option value="watched-desc">Recently watched</option>
+        <option value="watched-asc">Least recently watched</option>
+        <option value="stars-desc">Highest rated</option>
+        <option value="stars-asc">Lowest rated</option>
+        <option value="year-desc">Newest release</option>
+        <option value="year-asc">Oldest release</option>
+        <option value="title-asc">Title A–Z</option>
+      </select>
+      <span class="count" id="count" aria-live="polite"></span>
+    </form>
+    <div class="grid" id="grid"></div>
+    <button type="button" class="more" id="more" hidden>Show more</button>
+    <noscript><p class="empty">Enable JavaScript to browse the full ratings list.</p></noscript>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span id="updated"></span>
+</footer>
+
+<script src="static/app.js?v=877e5127c6" defer></script>
+</body>
+</html>
